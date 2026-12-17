@@ -1,0 +1,25 @@
+# Gradle / Android build output
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material and artifacts — never commit
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.apk
+*.aab
+*.hprof
+
+# Local machine files
+.DS_Store
+Thumbs.db
+*.log

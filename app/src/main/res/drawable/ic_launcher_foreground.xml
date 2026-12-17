@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- A white heart carrying a teal pulse line: "vivo 健康小桥". -->
+    <group
+        android:pivotX="12"
+        android:pivotY="12"
+        android:scaleX="0.64"
+        android:scaleY="0.64">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M12,21.2 L10.6,19.9 C5.5,15.3 2.2,12.3 2.2,8.6 C2.2,5.6 4.6,3.3 7.6,3.3 C9.3,3.3 11.0,4.1 12,5.4 C13.0,4.1 14.7,3.3 16.4,3.3 C19.4,3.3 21.8,5.6 21.8,8.6 C21.8,12.3 18.5,15.3 13.4,19.9 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M5.2,12.2 L8.7,12.2 L10.0,9.3 L11.9,15.0 L13.4,11.4 L14.3,12.2 L18.8,12.2"
+            android:strokeColor="#FF0B5A68"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="1.25" />
+    </group>
+</vector>
