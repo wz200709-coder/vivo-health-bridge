@@ -2,7 +2,7 @@
 
 把 vivo 手机上「vivo 健康」已经记录的 **睡眠、心率、血氧、今日活动（步数/距离/活动热量）和最近一条锻炼**
 复制一份到你本机的 **Health Connect**。Health Connect 是系统的公共健康数据池：**任何你在系统里授予了
-读取权限的应用或软件都能读**，不限于 Muse——别的健康/运动 App、自己的小工具也可以。每个 App 能读到哪些
+读取权限的应用或软件都能读**——别的健康/运动 App、自己写的小工具都可以。每个 App 能读到哪些
 数据类型，由它在 Health Connect 里申请并获得的权限决定。
 
 这个仓库是 [Akari Pulse](https://github.com/yoruuuchan/akari-pulse) 的**简化本机版**：去掉了原版的网络、
@@ -19,12 +19,12 @@ relay、RPC 和闭源 AAR，只保留「读 vivo 数据 → 写本机 Health Con
 vivo 健康（sleep / care JSON、计步 provider）
         │  (app 私有 provider 读取，无网络)
         ▼
-vivo 健康小桥  ──写──▶  本机 Health Connect  ──读──▶  任何获授权的 Health Connect 应用（Muse 等）
+vivo 健康小桥  ──写──▶  本机 Health Connect  ──读──▶  任何获授权的 Health Connect 应用
 ```
 
-- **不只服务 Muse。** 本应用不绑定、不推送任何特定读取方，只负责把数据写进 Health Connect；系统里任何
-  获得了对应读取权限的软件都能读（包括其他健康/运动 App、自己写的小工具等）。读取权限由你在系统里逐个应用控制。
-  不同 App 申请的数据类型不同；比如 Muse 的权限页里没有血氧，那是 Muse 自己没申请，不是 HC 里没有这个概念。
+- 本应用不绑定、不推送任何特定读取方，只负责把数据写进 Health Connect；系统里任何获得了对应读取权限的
+  软件都能读（包括其他健康/运动 App、自己写的小工具等）。读取权限由你在系统里逐个应用控制；
+  不同 App 申请的数据类型可能不同。
 - **没有 INTERNET 权限**，没有网络请求，没有 relay / RPC / WebView / okhttp；数据只在本机。
 - 7 个 Health Connect 写权限：睡眠、心率、血氧、步数、距离、活动热量（运动消耗的卡路里）、锻炼。
 - `WorkManager` 周期同步：最近一次配置 **每小时**（系统可能因 Doze/省电推迟），App 里可点「立即同步」；
